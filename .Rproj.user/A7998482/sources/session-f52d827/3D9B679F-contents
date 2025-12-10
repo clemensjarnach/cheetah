@@ -1,0 +1,37 @@
+# Print regression & data cleaning cheatsheet
+#
+# This function prints notes and reminders for regression analysis,
+# data cleaning, and R coding practices.
+
+
+cheats <- function() {
+  cat("
+=======================
+      R CHEATSHEET
+=======================
+
+FACTORISE:
+  df$var <- factor(df$var)
+
+ORDERED FACTOR (LIKERT):
+  df$likert <- ordered(df$likert)
+
+LOG TRANSFORMATION:
+  df$income_log <- log(df$income + 0.001)  # avoid log(0)
+
+QUADRATIC TERMS:
+  lm(y ~ x + I(x^2), data = df)
+
+INTERACTIONS:
+  lm(y ~ x*z, data = df)
+
+RESIDUAL DIAGNOSTICS:
+  plot(model)
+  car::vif(model)          # check collinearity
+  lmtest::bptest(model)    # check heteroskedasticity
+
+GENERAL INTERPRETATION TEMPLATES:
+  - 'On average, holding other variables constant...'
+  - 'Controlling for X, a one-unit increase in Y is associated with...'
+")
+}

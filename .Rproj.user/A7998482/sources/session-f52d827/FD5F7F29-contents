@@ -1,0 +1,47 @@
+
+#------------------------------------------------------------
+# ops_cheats(): Arithmetic, logical and comparison operators
+#------------------------------------------------------------
+
+#' Overview of operators used in R
+#'
+#' Prints common arithmetic, comparison, logical and assignment operators.
+#' @export
+ops_cheats <- function() {
+  cat("
+=== OPERATORS IN R ===
+
+ARITHMETIC:
+  a + b     add two values
+  a - b     subtract the second from the first
+  a * b     multiply values
+  a / b     divide
+  a ^ b     exponent
+  a %% b    remainder after division
+  a %/% b   integer division
+
+COMPARISON:
+  a == b    equal
+  a != b    not equal
+  a > b     greater than
+  a < b     less than
+  a >= b    greater or equal
+  a <= b    less or equal
+
+LOGICAL:
+  !x        logical NOT
+  x & y     element-wise AND
+  x && y    single AND (useful in if statements)
+  x | y     element-wise OR
+  x || y    single OR
+
+ASSIGNMENT:
+  x <- 1    common assignment operator
+  x = 1     alternative form
+
+OTHER USEFUL OPERATORS:
+  %in%      test whether values appear in a set
+  $         access a named column in a list/data frame
+  %>%       pipe operator (passes results into the next function)
+")
+}
